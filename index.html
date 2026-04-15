@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jinx — Arcane Profile</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-wrap">
+      <article class="profile-card" data-testid="test-profile-card" aria-labelledby="profile-name">
+
+        <figure class="profile-figure">
+          <img
+            id="avatar-image"
+            class="profile-avatar"
+            data-testid="test-user-avatar"
+            src="https://i.etsystatic.com/17622040/r/il/8af8bb/4246877879/il_570xN.4246877879_pg3h.jpg"
+            alt="Portrait of Jinx from Arcane"
+            onerror="this.src='https://static.wikia.nocookie.net/arcane/images/8/89/Jinx_Profile.jpg'"
+          />
+          <figcaption class="sr-only">Profile avatar — Jinx from Arcane</figcaption>
+        </figure>
+
+        <div class="profile-content">
+          <header class="profile-header">
+            <h1 id="profile-name" data-testid="test-user-name">Jinx</h1>
+            <p data-testid="test-user-bio">
+              Born Powder. Loose cannon of the undercity. Weapons engineer, chaos artist,
+              and reluctant symbol of Zaun's rebellion.
+            </p>
+          </header>
+
+          <hr class="divider" />
+
+          <section class="time-section" aria-label="Current epoch time">
+            <h2 class="section-title">Current Time (ms)</h2>
+            <p
+              id="epoch-time"
+              class="time-value"
+              data-testid="test-user-time"
+              aria-live="polite"
+              aria-atomic="true"
+            ></p>
+          </section>
+
+          <hr class="divider" />
+
+          <nav
+            class="social-links"
+            aria-label="Social media links"
+            data-testid="test-user-social-links"
+          >
+            <h2 class="section-title">Social Links</h2>
+            <ul>
+              <li>
+                <a
+                  href="https://x.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-twitter"
+                  aria-label="Visit Twitter profile"
+                  >Twitter</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-github"
+                  aria-label="Visit GitHub profile"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-linkedin"
+                  aria-label="Visit LinkedIn profile"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <hr class="divider" />
+
+          <section class="lists-grid" aria-label="Personal preferences">
+            <section aria-label="Hobbies">
+              <h2 class="section-title">Hobbies</h2>
+              <ul data-testid="test-user-hobbies">
+                <li>Building increasingly large guns</li>
+                <li>Painting Fishbones pink</li>
+                <li>Blowing up Piltover infrastructure</li>
+              </ul>
+            </section>
+
+            <section aria-label="Dislikes">
+              <h2 class="section-title">Dislikes</h2>
+              <ul data-testid="test-user-dislikes">
+                <li>Enforcers and their rules</li>
+                <li>Being called Powder</li>
+                <li>Bombs that don't go off</li>
+              </ul>
+            </section>
+          </section>
+        </div>
+
+      </article>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
